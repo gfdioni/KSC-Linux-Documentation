@@ -52,7 +52,7 @@ Sebagai gambaran diagram bawah ini menjelaskan bagaimana KSC bekerja
 
 <figure><img src=".gitbook/assets/diagram.svg" alt=""><figcaption></figcaption></figure>
 
-<a href="https://app.gitbook.com/s/SE28P1ZhvhV5zyCqMMhf/getting-started/getting-started" class="button primary" data-icon="rocket-launch">Get started</a> <a href="https://app.gitbook.com/o/u29BGUdZIy9faN9Y6q65/s/bzgo3HmkaPUrCgeb9bZq/" class="button secondary" data-icon="terminal">API reference</a>
+<p align="center"><a href="https://app.gitbook.com/s/SE28P1ZhvhV5zyCqMMhf/getting-started/getting-started" class="button primary" data-icon="rocket-launch">Get started</a></p>
 
 &#x20;
 
